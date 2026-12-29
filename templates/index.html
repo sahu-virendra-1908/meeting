@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meeting Briefing Agent</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <div id="auth-controls"></div>
+
+        <h1>Automated Meeting Briefing Agent 🚀</h1>
+        
+        <div id="login-section">
+            <p>Please connect your Google Calendar to begin.</p>
+            <a href="/login" class="action-btn">Login with Google</a>
+        </div>
+
+        <div id="app-content" style="display: none;">
+            <a href="/upload" class="action-btn upload-link">Process a Recording →</a>
+            <h2>Your Upcoming Meetings</h2>
+            <div id="meetings-loader" class="loader"></div>
+            <ul id="meetings-list"></ul>
+        </div>
+    </main>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
